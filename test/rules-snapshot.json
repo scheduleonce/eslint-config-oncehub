@@ -335,7 +335,8 @@
   "sonarjs/function-name": [
     0,
     {
-      "format": "^[_a-z][a-zA-Z0-9]*$"
+      "format": "^[_a-z][a-zA-Z0-9]*$",
+      "ignoreCallArgumentKeys": false
     }
   ],
   "sonarjs/class-name": [
@@ -408,6 +409,9 @@
     {
       "max": 3
     }
+  ],
+  "sonarjs/links-identical-texts-different-targets": [
+    2
   ],
   "sonarjs/no-redundant-parentheses": [
     0
@@ -589,7 +593,7 @@
     0
   ],
   "sonarjs/no-empty-test-file": [
-    2
+    0
   ],
   "sonarjs/no-ignored-return": [
     2
@@ -1437,6 +1441,9 @@
     0
   ],
   "@stylistic/linebreak-style": [
+    0
+  ],
+  "@stylistic/list-style": [
     0
   ],
   "@stylistic/max-statements-per-line": [

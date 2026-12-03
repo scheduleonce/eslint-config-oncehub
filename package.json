@@ -1,13 +1,14 @@
 {
   "name": "@oncehub/eslint-config",
-  "version": "5.5.1",
+  "version": "6.0.0",
   "description": "ESLint configuration for micro-services built using Node.js and TypeScript",
   "main": "index.js",
   "scripts": {
-    "test": "node test"
+    "test": "node test",
+    "preinstall": "npx only-allow pnpm"
   },
   "engines": {
-    "node": ">=18"
+    "node": "^20.19.0 || ^22.13.0 || >=24"
   },
   "type": "module",
   "author": "Rajat Saxena <rajat.saxena@oncehub.com>",
@@ -22,7 +23,8 @@
     "eslint": "^10.4.1"
   },
   "devDependencies": {
-    "eslint": "10.3.0"
+    "eslint": "10.3.0",
+    "only-allow": "1.2.2"
   },
   "repository": {
     "type": "git",
@@ -36,5 +38,13 @@
     "index.js",
     "README.md",
     "LICENSE"
-  ]
+  ],
+  "packageManager": "pnpm@12.17.0",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.17.0",
+      "onFail": "download"
+    }
+  }
 }
