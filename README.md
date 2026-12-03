@@ -13,7 +13,7 @@ It uses the ESLint v9+ flat configuration format.
 To install this module, run the following command:
 
 ```sh
-$ npm install --save-dev @oncehub/eslint-config
+$ pnpm add --save-dev @oncehub/eslint-config
 ```
 
 Note that it requires ESLint v10.4.1 or later.
@@ -44,13 +44,13 @@ As a byproduct, the tests are also checking that the configuration is valid and 
 You can also further debug the config via:
 
 ```sh
-$ npx eslint --debug -c index.js index.js
+$ pnpm exec eslint --debug -c index.js index.js
 ```
 
 To generate a new rules snapshot file:
 
 ```sh
-$ npx eslint --print-config index.js -c index.js > output.json
+$ pnpm exec eslint --print-config index.js -c index.js > output.json
 ```
 
 Copy the rules from the output file into `test/rules-snapshot.json`
